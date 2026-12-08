@@ -1,0 +1,21 @@
+FLIPMART E-COMMERCE — QUICK START (Windows)
+
+1) Install Node.js and MongoDB Community Server.
+2) Open PowerShell in this project folder.
+3) Backend terminal:
+   cd backend
+   npm install
+   (edit .env; set your own JWT_SECRET and admin password)
+   npm run seed
+   npm run dev
+4) Open a SECOND terminal:
+   cd frontend
+   npm install
+   npm run dev
+5) Open http://localhost:5173
+
+Admin login uses ADMIN_EMAIL and ADMIN_PASSWORD from backend/.env.
+Default demo values are admin@flipmart.com / ChangeMe123!
+Change the demo password before sharing/deploying this project.
+
+Read README.md for full setup, folder structure and API endpoints.
