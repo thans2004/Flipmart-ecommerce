@@ -9,6 +9,12 @@ import orderRoutes from './src/routes/orderRoutes.js';
 const app = express();
 app.use(cors({ origin: process.env.CLIENT_URL?.split(',') || 'http://localhost:5173' }));
 app.use(express.json({ limit: '2mb' }));
+app.get('/', (req, res) => {
+  res.json({
+    message: 'Welcome to Flipmart API',
+    status: 'Server is running'
+  });
+});
 app.get('/api/health', (_req, res) => res.json({ status: 'ok', app: 'Flipmart API' }));
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
